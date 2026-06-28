@@ -1,0 +1,29 @@
+// Exact colors sampled from the UI images
+$primary:    #2E3192;
+$accent:     #EFA320;
+$page-bg:    #F4F4F2;
+$scan-gray:  #8C8C8E;
+$white:      #FFFFFF;
+$dark-text:  #48474D;
+$muted-text: #5C6270;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica,
+    Arial, sans-serif;
+  background: $page-bg;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+}

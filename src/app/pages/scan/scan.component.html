@@ -1,0 +1,23 @@
+<div class="scan-page">
+
+  <!-- Top bar -->
+  <div class="scan-page__topbar">
+    <button class="scan-page__cancel" (click)="cancel()" type="button">Cancel</button>
+    <span class="scan-page__title">Scan QR Code</span>
+    <span class="scan-page__spacer"></span>
+  </div>
+
+  <!-- Camera / scanner area -->
+  <div class="scan-page__camera-area">
+    <ngx-scanner-qrcode
+      #scanner="scanner"
+      [isBeep]="false"
+      (event)="onScanEvent($event)">
+    </ngx-scanner-qrcode>
+
+    <div class="scan-page__overlay" *ngIf="loading">
+      <div class="scan-page__spinner"></div>
+    </div>
+  </div>
+
+</div>

@@ -1,0 +1,61 @@
+<app-brand-header></app-brand-header>
+
+<main class="home">
+  <section class="home__content">
+
+    <h1 class="home__title">Welcome to Visa on Arrival scanner</h1>
+    <p class="home__subtitle">
+      Lorem ipsum dolor sit amet consectetur.<br>
+      Adipiscing mi et vitae at lectus malesuada
+    </p>
+
+    <p class="home__scan-label">Scan QR code</p>
+
+    <button class="home__qr-btn" (click)="goToScan()" aria-label="Scan QR code">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110"
+           width="88" height="88" fill="none">
+        <!-- Scan-frame corners -->
+        <path d="M14 32 L14 14 L32 14" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M78 14 L96 14 L96 32" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M14 78 L14 96 L32 96" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M78 96 L96 96 L96 78" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- QR finder top-left -->
+        <rect x="22" y="22" width="20" height="20" rx="2" fill="white"/>
+        <rect x="26" y="26" width="12" height="12" rx="1" fill="#2E3192"/>
+        <rect x="29" y="29" width="6" height="6" fill="white"/>
+        <!-- QR finder top-right -->
+        <rect x="68" y="22" width="20" height="20" rx="2" fill="white"/>
+        <rect x="72" y="26" width="12" height="12" rx="1" fill="#2E3192"/>
+        <rect x="75" y="29" width="6" height="6" fill="white"/>
+        <!-- QR finder bottom-left -->
+        <rect x="22" y="68" width="20" height="20" rx="2" fill="white"/>
+        <rect x="26" y="72" width="12" height="12" rx="1" fill="#2E3192"/>
+        <rect x="29" y="75" width="6" height="6" fill="white"/>
+        <!-- QR data dots -->
+        <rect x="50" y="24" width="5" height="5" fill="white"/>
+        <rect x="57" y="24" width="5" height="5" fill="white"/>
+        <rect x="50" y="31" width="5" height="5" fill="white"/>
+        <rect x="24" y="50" width="5" height="5" fill="white"/>
+        <rect x="31" y="50" width="5" height="5" fill="white"/>
+        <rect x="24" y="57" width="5" height="5" fill="white"/>
+        <rect x="50" y="50" width="5" height="5" fill="white"/>
+        <rect x="57" y="50" width="5" height="5" fill="white"/>
+        <rect x="64" y="50" width="5" height="5" fill="white"/>
+        <rect x="50" y="57" width="5" height="5" fill="white"/>
+        <rect x="64" y="57" width="5" height="5" fill="white"/>
+        <rect x="57" y="64" width="5" height="5" fill="white"/>
+        <rect x="64" y="64" width="5" height="5" fill="white"/>
+        <rect x="71" y="50" width="5" height="5" fill="white"/>
+        <rect x="78" y="57" width="5" height="5" fill="white"/>
+        <rect x="71" y="64" width="5" height="5" fill="white"/>
+        <rect x="78" y="64" width="5" height="5" fill="white"/>
+      </svg>
+    </button>
+
+    <p class="home__or">Or</p>
+    <p class="home__inquiry">QR Inquiry</p>
+
+    <button class="home__manual-btn" type="button">Enter passport manually</button>
+
+  </section>
+</main>
